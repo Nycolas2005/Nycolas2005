@@ -7,12 +7,18 @@ Queria acompanhar minhas contas e meus cartões em uma tela só. Desse problema 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/nycolas-davi-890275206/)
 [![Gmail](https://img.shields.io/badge/Gmail-BB443E?style=flat-square&logo=gmail&logoColor=white)](mailto:nycolasdavigr@gmail.com)
 
-![Nycolas Davi · Desenvolvimento web · Aracaju, SE](assets/galaxia.svg)
+### 🛰️ Tecnologias
 
-[![Perfil de Nycolas2005 no GitHub. Na data de criação deste painel, 15 repositórios públicos, 5 seguidores e 4 perfis seguidos.](assets/perfil.svg)](https://github.com/Nycolas2005?tab=repositories)
+| Interfaces | APIs e dados | Automação e ferramentas |
+| --- | --- | --- |
+| React, Next.js, TypeScript, Tailwind CSS | Python, FastAPI, PostgreSQL | n8n, Docker, Git |
 
-![Tecnologias. Interfaces com React, Next.js, TypeScript e Tailwind CSS. APIs e dados com Python, FastAPI e PostgreSQL. Automação e ferramentas com n8n, Docker e Git.](assets/tecnologias.svg)
+### 🌌 Constelação de projetos
 
-![Projetos. Assistente financeiro pessoal para acompanhar contas e cartões. MirrorFit, protótipo de provador virtual. Portfólio pessoal com projetos de desenvolvimento web.](assets/projetos.svg)
+| Projeto | O que estou construindo |
+| --- | --- |
+| **Assistente financeiro pessoal** | Um painel para consultar contas, cartões e transações de diferentes bancos usando a API da Pluggy. |
+| **MirrorFit** | Um protótipo de provador virtual para explorar como uma peça de roupa ficaria no corpo, usando OpenCV e MediaPipe. |
+| **[Portfólio pessoal](https://github.com/Nycolas2005/portfolio)** | Meu espaço de apresentação na web, com foco em CSS. |
 
-[Ver o código do meu portfólio no GitHub →](https://github.com/Nycolas2005/portfolio)
+[Explorar meus repositórios →](https://github.com/Nycolas2005?tab=repositories)
